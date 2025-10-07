@@ -2,11 +2,20 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF00&width=435&lines=Hola%2C+soy+Jorge+F!;Bienvenido+a+mi+perfil+de+GitHub" alt="Typing SVG" />
 
+<br>
+
 <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="250" alt="Bienvenida animada" />
+
+
+
+<br>
+
 
 ![GitHub followers](https://img.shields.io/github/followers/jorgeF1990?style=social)
 ![Profile views](https://komarev.com/ghpvc/?username=jorgeF1990&color=blue)
+<br>
 ![jorgeF1990's GitHub stats](https://github-readme-stats.vercel.app/api?username=jorgeF1990&show_icons=true&theme=radical&hide_title=true)
+<br>
 ![jorgeF1990's GitHub streak](https://streak-stats.demolab.com/?user=jorgeF1990&theme=radical)
 
 ---
@@ -21,57 +30,58 @@ Me considero una persona curiosa, autodidacta y resolutiva, constantemente busca
 
 ---
 
-## 📚 Formación y experiencia
+## 📚 Formación & Certificados
 
-- 🎓 Estudiante de Analista de Sistemas.
-- 📚 Diplomaturas en Full Stack y en Base de Datos.
-- 💻 Cursos realizados: Java y curso introductorio de Python.
-- 💼 Soporte IT en <b>Portfolio Investment</b>.
+- 🎓 Estudiante de Analista de Sistemas
+- 📜 Diplomatura Full Stack (2024)
+- 📜 Diplomatura en Base de Datos (2023)
+- 🏅 Curso de Java (2023)
+- 🏅 Curso introductorio de Python
 
 ---
 
-## 🚀 Tecnologías y herramientas
+## 🚀 Tecnologías & Herramientas
 
 <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="100" alt="Tecnologías animadas" />
 
 ### Lenguajes
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" alt="C#"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" alt="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40" alt="C#"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" alt="TypeScript"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" alt="CSS"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" alt="HTML"/>
 </p>
 
-### Frameworks y Librerías
+### Frameworks & Librerías
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="40" alt="Angular"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="40" alt="Angular"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" alt="React"/>
 </p>
 
 ### Bases de datos
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" alt="Firebase"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" alt="MySQL"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" alt="Firebase"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" alt="MongoDB"/>
 </p>
 
-### Herramientas y Otros
+### Herramientas & Otros
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Proxmox_logo.png" width="40" alt="Proxmox"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" alt="Linux"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Proxmox_logo.png" width="40" alt="Proxmox"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" alt="Linux"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"/>
 </p>
 
 ---
 
-## 📖 Aprendiendo actualmente
+## 📖 Actualmente aprendiendo
 
 <img src="https://media.giphy.com/media/xT9IgzoKnwFNmISR8I/giphy.gif" width="150" alt="Aprendizaje animado" />
 
-- Docker y DevOps
+- Docker & DevOps
 - Seguridad informática
 - Programación funcional
 
@@ -80,7 +90,7 @@ Me considero una persona curiosa, autodidacta y resolutiva, constantemente busca
 ## 🖥️ Herramientas favoritas
 
 - Visual Studio Code
-- Git y GitHub
+- Git & GitHub
 - Ubuntu Linux
 
 ---
@@ -89,14 +99,6 @@ Me considero una persona curiosa, autodidacta y resolutiva, constantemente busca
 
 - [ConversorEaJ](https://github.com/jorgeF1990/ConversorEaJ)
 - [CRUD_frontend_backend](https://github.com/jorgeF1990/CRUD_frontend_backend)
-
----
-
-## 🏅 Certificados
-
-- Diplomatura Full Stack (2024)
-- Diplomatura en Base de Datos (2023)
-- Curso de Java (2023)
 
 ---
 
@@ -109,11 +111,12 @@ Me considero una persona curiosa, autodidacta y resolutiva, constantemente busca
 
 ---
 
-## 📫 Cómo contactarme
+## 📫 Contacto
 
 <a href="mailto:jorgesfb29@gmail.com" target="_blank">
   <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="30" alt="Email" />
 </a>
+&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/jorge-fern%C3%A1ndez-montaner-50115412b/" target="_blank">
   <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="30" alt="LinkedIn" />
 </a>
